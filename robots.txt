@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ibenhanan5757-beep.github.io/sitemap.xml

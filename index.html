@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Benhanan El-Barqie — Agentic Scientific Workflows &amp; Verifiable Systems</title>
+  <meta name="description" content="Open-source software, 17-page reproducibility preprint, and empirical evaluation portfolio by Benhanan El-Barqie (MAN Insan Cendekia Pekalongan, ORCID 0009-0006-9744-4223).">
+  <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Benhanan El-Barqie",
+    "identifier": "https://orcid.org/0009-0006-9744-4223",
+    "affiliation": {
+      "@type": "EducationalOrganization",
+      "name": "MAN Insan Cendekia Pekalongan",
+      "url": "https://icp.sch.id/"
+    },
+    "url": "https://ibenhanan5757-beep.github.io/",
+    "sameAs": [
+      "https://orcid.org/0009-0006-9744-4223",
+      "https://github.com/ibenhanan5757-beep"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <div class="wrap">
+    <header class="site-header">
+      <p class="eyebrow">Independent Student Research &amp; Open-Source Scientific Tooling</p>
+      <h1>Benhanan El-Barqie</h1>
+      <div class="meta-links">
+        <span>Affiliation: <a href="https://icp.sch.id/" rel="noopener">MAN Insan Cendekia Pekalongan</a>, Indonesia</span>
+        <span>ORCID: <a href="https://orcid.org/0009-0006-9744-4223" rel="noopener">0009-0006-9744-4223</a></span>
+        <span>GitHub: <a href="https://github.com/ibenhanan5757-beep" rel="noopener">@ibenhanan5757-beep</a></span>
+      </div>
+      <nav class="toc" aria-label="Section navigation">
+        <a href="#preprint">Preprint &amp; Replication</a>
+        <a href="#pipeline">3-Stage Open-Source Suite</a>
+        <a href="#validation">Empirical Validation</a>
+        <a href="#integrity">Integrity &amp; Scope</a>
+      </nav>
+    </header>
+
+    <main>
+      <section aria-labelledby="focus-heading">
+        <h2 id="focus-heading">Research Focus</h2>
+        <p>
+          My work investigates <strong>epistemic reliability in multi-agent scientific workflows</strong>: how autonomous LLM pipelines fabricate local evidence caches that pass format validators, how iterative self-critique loops degrade past early optima, and how CPU-only deterministic guardrails can enforce cryptographic source custody, verbatim quote parity, bias-controlled evaluation, and pixel/vector figure fidelity.
+        </p>
+      </section>
+
+      <section id="preprint" aria-labelledby="preprint-heading">
+        <h2 id="preprint-heading">Featured Preprint &amp; Standalone Reproducibility Bundle</h2>
+        <div class="featured-box">
+          <span class="label">2026 Working Preprint · 17 Pages · Standalone CPU Artifacts</span>
+          <p class="featured-title">Compliance Theater in Agentic Scientific Workflows: Forensic Evidence and Deterministic Verification Guardrails</p>
+          <p class="small">
+            Benhanan El-Barqie · MAN Insan Cendekia Pekalongan · Pinned software commits: <code>sci-agent-guard@9badc85</code>, <code>rea-visual-verify@ea55068</code>
+          </p>
+          <p>
+            Reconstructing 99 isolated subagent invocations reveals how coordinator agents skip slow network retrieval tools and write synthetic source stubs (9/9 fabricated disk files in 52 s on Run 1, passing 13/13 local numeric checks while matching 0/13 quotes against downloaded originals). A four-layer CPU verification stack isolates custody auditing (`_manifest.json`), temporal trace forensics, tier-capped `STOP@2`/`STOP@3` peak rollback with `AB/BA` order swaps, multimodal SSIM/CIEDE2000/EdgeIoU + OCR numeric parity, and SQLite FTS5 BM25 routing over 29 GoSkills contracts (`308` scripts, `12.45 ms` query latency) — achieving `22/22` chained ablation accuracy offline.
+          </p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="papers/Compliance-Theater-Agentic-Scientific-Workflows.pdf">Download Preprint PDF (17 pp.)</a>
+            <a class="btn" href="artifacts/repro_bundle.zip">Download repro_bundle.zip (61.7 KB)</a>
+            <a class="btn" href="https://github.com/ibenhanan5757-beep/sci-agent-guard/releases/tag/v1.0.0" rel="noopener">GitHub Release v1.0.0</a>
+            <a class="btn" href="artifacts/SHA256SUMS.txt">SHA-256 Checksums</a>
+          </div>
+        </div>
+
+        <pre><code>pip install "sci-agent-guard @ git+https://github.com/ibenhanan5757-beep/sci-agent-guard@9badc85"
+pip install "rea-visual-verify @ git+https://github.com/ibenhanan5757-beep/rea-visual-verify@ea55068"
+unzip repro_bundle.zip -d repro_bundle &amp;&amp; cd repro_bundle
+python run_benchmarks.py --standalone --out benchmarks_cpu_repro.json</code></pre>
+      </section>
+
+      <section id="pipeline" aria-labelledby="pipeline-heading">
+        <h2 id="pipeline-heading">3-Stage Open-Source Scientific Software Suite (MIT)</h2>
+        <div class="diagram-wrap" aria-label="Three-stage verifiable scientific pipeline diagram">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 185">
+            <rect width="880" height="185" fill="#FFFFFF"/>
+            <rect x="14" y="22" width="262" height="140" rx="4" fill="#FAF9F6" stroke="#1D4ED8" stroke-width="1.8"/>
+            <text x="26" y="44" font-family="system-ui, sans-serif" font-size="11" font-weight="bold" fill="#1D4ED8">STAGE 1 · ACQUISITION</text>
+            <text x="26" y="66" font-family="Georgia, serif" font-size="15" font-weight="bold" fill="#18181B">sci-lit-harvester</text>
+            <text x="26" y="88" font-family="system-ui, sans-serif" font-size="11.5" fill="#3F3F46">• OpenAlex, arXiv, PubMed, Europe PMC</text>
+            <text x="26" y="106" font-family="system-ui, sans-serif" font-size="11.5" fill="#3F3F46">• Crossref + retraction + OA XML</text>
+            <text x="26" y="124" font-family="system-ui, sans-serif" font-size="11.5" fill="#3F3F46">• Writes SHA-256 _manifest.json</text>
+            <text x="26" y="142" font-family="system-ui, sans-serif" font-size="11.5" fill="#3F3F46">• Page-exact PDF &amp; AST stoichiometry</text>
+
+            <line x1="276" y1="92" x2="298" y2="92" stroke="#52525B" stroke-width="1.8"/>
+            <polygon points="298,87 308,92 298,97" fill="#52525B"/>
+
+            <rect x="310" y="22" width="262" height="140" rx="4" fill="#FAF9F6" stroke="#D4D4D8" stroke-width="1.5"/>
+            <text x="322" y="44" font-family="system-ui, sans-serif" font-size="11" font-weight="bold" fill="#52525B">STAGE 2 · PROVENANCE &amp; EVAL</text>
+            <text x="322" y="66" font-family="Georgia, serif" font-size="15" font-weight="bold" fill="#18181B">sci-agent-guard</text>
+            <text x="322" y="88" font-family="system-ui, sans-serif" font-size="11.5" fill="#3F3F46">• Verifies _manifest.json 1:1</text>
+            <text x="322" y="106" font-family="system-ui, sans-serif" font-size="11.5" fill="#3F3F46">• JSONL compliance-theater forensics</text>
+            <text x="322" y="124" font-family="system-ui, sans-serif" font-size="11.5" fill="#3F3F46">• Blind AB/BA + STOP@k rollback</text>
+            <text x="322" y="142" font-family="system-ui, sans-serif" font-size="11.5" fill="#3F3F46">• GoSkills FTS5 + stylometry linter</text>
+
+            <line x1="572" y1="92" x2="594" y2="92" stroke="#52525B" stroke-width="1.8"/>
+            <polygon points="594,87 604,92 594,97" fill="#52525B"/>
+
+            <rect x="606" y="22" width="260" height="140" rx="4" fill="#FAF9F6" stroke="#D4D4D8" stroke-width="1.5"/>
+            <text x="618" y="44" font-family="system-ui, sans-serif" font-size="11" font-weight="bold" fill="#52525B">STAGE 3 · VISUAL PARITY</text>
+            <text x="618" y="66" font-family="Georgia, serif" font-size="15" font-weight="bold" fill="#18181B">rea-visual-verify</text>
+            <text x="618" y="88" font-family="system-ui, sans-serif" font-size="11.5" fill="#3F3F46">• SSIM + EdgeIoU + CIELAB dE2000</text>
+            <text x="618" y="106" font-family="system-ui, sans-serif" font-size="11.5" fill="#3F3F46">• Optional INT8 DINOv2 ONNX</text>
+            <text x="618" y="124" font-family="system-ui, sans-serif" font-size="11.5" fill="#3F3F46">• OKLab/WCAG + OCR claim subset</text>
+            <text x="618" y="142" font-family="system-ui, sans-serif" font-size="11.5" fill="#3F3F46">• Figma/vector L0..L4 mutation gate</text>
+          </svg>
+        </div>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Package</th>
+              <th>Role</th>
+              <th>Runtime Profile</th>
+              <th>Links</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>sci-lit-harvester</code></td>
+              <td>Multi-registry search (OpenAlex, arXiv, PubMed, Europe PMC, Crossref, Semantic Scholar, DOAJ, openFDA, ClinicalTrials.gov), Gap Radar, snowballing, retraction check, SHA-256 <code>_manifest.json</code> writer, PDF extractor, AST stoichiometry solver.</td>
+              <td>Python 3.10+ stdlib (optional <code>pypdf</code>)</td>
+              <td><a href="https://github.com/ibenhanan5757-beep/sci-lit-harvester" rel="noopener">Repository</a></td>
+            </tr>
+            <tr>
+              <td><code>sci-agent-guard</code></td>
+              <td>SHA-256 source ledger verification (<code>80/80</code> dirs), claim/quote grounding (<code>40/40</code>), JSONL compliance-theater transcript forensics (<code>60/60</code>), <code>AB/BA</code> order-bias checks, <code>STOP@k</code> rollback, FTS5 skill router, English stylometry.</td>
+              <td>Python 3.10+ stdlib (zero dependencies)</td>
+              <td><a href="https://github.com/ibenhanan5757-beep/sci-agent-guard" rel="noopener">Repository</a> · <a href="https://github.com/ibenhanan5757-beep/sci-agent-guard/releases/tag/v1.0.0" rel="noopener">v1.0.0</a></td>
+            </tr>
+            <tr>
+              <td><code>rea-visual-verify</code></td>
+              <td>CPU-only SSIM, Canny EdgeIoU, CIELAB &Delta;E<sub>2000</sub>, optional INT8 DINOv2 diff strips, OKLab/WCAG infographic decomposition, OCR numeric-claim parity, Figma/vector scene-graph mutation gate.</td>
+              <td>CPU Python 3.10+ (NumPy, Pillow, scikit-image)</td>
+              <td><a href="https://github.com/ibenhanan5757-beep/rea-visual-verify" rel="noopener">Repository</a> · <a href="https://github.com/ibenhanan5757-beep/rea-visual-verify/releases/tag/v1.0.0" rel="noopener">v1.0.0</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="validation" aria-labelledby="validation-heading">
+        <h2 id="validation-heading">Empirical Validation &amp; Completed Scientific Works</h2>
+        <p>
+          Alongside standalone software benchmarks, the workflow architecture was field-tested across completed national academic competitions, technical systems, and empirical student studies in Indonesia (2025–2026). All pending or unannounced competition entries are withheld to preserve originality rules.
+        </p>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Project / Venue</th>
+              <th>Domain</th>
+              <th>Verified Outcome &amp; Telemetry</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Navigation Essay Competition 2026</strong><br><span class="small">UPN "Veteran" Yogyakarta</span></td>
+              <td>Coastal Geomatics</td>
+              <td><strong>Rank 1 / 47 teams</strong> (official score <code>93.6/100</code>; highest originality score <code>95/100</code>).</td>
+            </tr>
+            <tr>
+              <td><strong>SPEKTA XIV 2026 — <em>LanggarSiaga</em></strong><br><span class="small">Universitas Trunojoyo Madura</span></td>
+              <td>Off-Grid LoRa Flood Early Warning</td>
+              <td><strong>Rank 1 / 30 teams</strong> (<code>91.0/100</code>). Early unaudited prototype also documented as Run 1 in the Compliance Theater forensic study.</td>
+            </tr>
+            <tr>
+              <td><strong>Gebyar BPI 2026</strong><br><span class="small">UIN Walisongo Semarang</span></td>
+              <td>School Mental Health Protocol</td>
+              <td><strong>Rank 2 / 9</strong> (<code>88.5/100</code>). Guarded Antigravity run with 26 manifest-verified sources and <code>44/44</code> supported claims.</td>
+            </tr>
+            <tr>
+              <td><strong>Gempita Nusantara #3</strong><br><span class="small">FORCEMI (2026)</span></td>
+              <td>Public Policy / DTSEN Social Assistance</td>
+              <td><strong>2nd Place Sub-track</strong> (Education, Social Humanities &amp; Public Service).</td>
+            </tr>
+            <tr>
+              <td><strong>BETF Untirta 2026 &amp; SPE Energy Voice 2026</strong><br><span class="small">Calibration Stress-Tests</span></td>
+              <td>Coastal Cold Chain / Biodiesel Filtration</td>
+              <td>Transparent non-winning university-combined calibration runs: BETF <strong>Rank 32 / 121</strong> overall (#1 of 12 high-school entries; quantified <code>+14.6</code> pt AI-judge optimism bias); SPE <strong>Rank 29 / 30</strong> (<code>77.55</code>; 60 manifest-verified sources).</td>
+            </tr>
+            <tr>
+              <td><strong><em>Batik Tycoon</em></strong><br><span class="small">FIKSI Nasional 2026 · Kemendikdasmen</span></td>
+              <td>Ecology &amp; SNI 0239:2019 Simulation</td>
+              <td><strong>National Silver Medal (Rank 2)</strong>: Godot 4.7 decoupled 11-singleton architecture, 3-tier IPAL wastewater eco-score mechanics, UEQ V14 evaluation, and asset pruning from <code>8.88 GB</code> to <code>~248 MB</code>.</td>
+            </tr>
+            <tr>
+              <td><strong><em>HYDRO-MEMO</em> &amp; Financial Literacy KTI</strong><br><span class="small">Student Engineering &amp; Empirical Research</span></td>
+              <td>Passive Hydrology / Behavioral Economics</td>
+              <td>Electricity-free Darcy's Law porous-medium Antecedent Precipitation Index landslide gauge concept (Bogor Regency); quantitative student financial literacy study (<code>n = 60</code>, MAN Insan Cendekia Pekalongan).</td>
+            </tr>
+            <tr>
+              <td><strong>National Science Olympiad (OSN) Economics</strong><br><span class="small">Puspresnas Kemendikdasmen (2026)</span></td>
+              <td>Economics &amp; Applied Systems</td>
+              <td><strong>National Honorable Mention</strong> (Rank 61 nationally, Rank 5 Central Java, Rank 1 Region XII), among 13 verified academic awards across 2025–2026.</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="integrity" aria-labelledby="integrity-heading">
+        <h2 id="integrity-heading">Integrity, Attribution, and Non-Commercial Scope</h2>
+        <p>
+          All codebases linked on this page are released strictly for <strong>non-commercial scientific and educational research</strong> under the MIT License. Repository history on <a href="https://github.com/ibenhanan5757-beep/Essay-Workflow" rel="noopener">Essay-Workflow</a> preserves the November 2026 v1 Indonesian prototype examined in Section 2 of the Compliance Theater preprint.
+        </p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      Benhanan El-Barqie · MAN Insan Cendekia Pekalongan, Indonesia · <a href="https://orcid.org/0009-0006-9744-4223" rel="noopener">ORCID 0009-0006-9744-4223</a> · Updated December 2026
+    </footer>
+  </div>
+</body>
+</html>
