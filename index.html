@@ -37,8 +37,8 @@
       </div>
       <nav class="toc" aria-label="Section navigation">
         <a href="#preprint">Preprint &amp; Replication</a>
-        <a href="#pipeline">3-Stage Open-Source Suite</a>
-        <a href="#validation">Empirical Validation</a>
+        <a href="#pipeline">4-Stage Open-Source Suite</a>
+        <a href="#validation">Empirical Validation &amp; Calibration</a>
         <a href="#integrity">Integrity &amp; Scope</a>
       </nav>
     </header>
@@ -77,39 +77,50 @@ python run_benchmarks.py --standalone --out benchmarks_cpu_repro.json</code></pr
       </section>
 
       <section id="pipeline" aria-labelledby="pipeline-heading">
-        <h2 id="pipeline-heading">3-Stage Open-Source Scientific Software Suite (MIT)</h2>
-        <div class="diagram-wrap" aria-label="Three-stage verifiable scientific pipeline diagram">
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 185">
-            <rect width="880" height="185" fill="#FFFFFF"/>
-            <rect x="14" y="22" width="262" height="140" rx="4" fill="#FAF9F6" stroke="#1D4ED8" stroke-width="1.8"/>
-            <text x="26" y="44" font-family="system-ui, sans-serif" font-size="11" font-weight="bold" fill="#1D4ED8">STAGE 1 · ACQUISITION</text>
-            <text x="26" y="66" font-family="Georgia, serif" font-size="15" font-weight="bold" fill="#18181B">sci-lit-harvester</text>
-            <text x="26" y="88" font-family="system-ui, sans-serif" font-size="11.5" fill="#3F3F46">• OpenAlex, arXiv, PubMed, Europe PMC</text>
-            <text x="26" y="106" font-family="system-ui, sans-serif" font-size="11.5" fill="#3F3F46">• Crossref + retraction + OA XML</text>
-            <text x="26" y="124" font-family="system-ui, sans-serif" font-size="11.5" fill="#3F3F46">• Writes SHA-256 _manifest.json</text>
-            <text x="26" y="142" font-family="system-ui, sans-serif" font-size="11.5" fill="#3F3F46">• Page-exact PDF &amp; AST stoichiometry</text>
+        <h2 id="pipeline-heading">4-Stage Closed-Loop Open-Source Scientific Software Suite (MIT)</h2>
+        <div class="diagram-wrap" aria-label="Four-stage closed-loop verifiable scientific pipeline diagram">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 190">
+            <rect width="920" height="190" fill="#FFFFFF"/>
+            <rect x="10" y="22" width="208" height="145" rx="4" fill="#FAF9F6" stroke="#1D4ED8" stroke-width="1.8"/>
+            <text x="22" y="44" font-family="system-ui, sans-serif" font-size="10.5" font-weight="bold" fill="#1D4ED8">STAGE 1 · ACQUISITION</text>
+            <text x="22" y="65" font-family="Georgia, serif" font-size="14" font-weight="bold" fill="#18181B">sci-lit-harvester</text>
+            <text x="22" y="87" font-family="system-ui, sans-serif" font-size="11" fill="#3F3F46">• OpenAlex, arXiv, PubMed, EPMC</text>
+            <text x="22" y="105" font-family="system-ui, sans-serif" font-size="11" fill="#3F3F46">• Crossref + retraction check</text>
+            <text x="22" y="123" font-family="system-ui, sans-serif" font-size="11" fill="#3F3F46">• Writes SHA-256 _manifest.json</text>
+            <text x="22" y="141" font-family="system-ui, sans-serif" font-size="11" fill="#3F3F46">• Page-exact PDF &amp; math</text>
 
-            <line x1="276" y1="92" x2="298" y2="92" stroke="#52525B" stroke-width="1.8"/>
-            <polygon points="298,87 308,92 298,97" fill="#52525B"/>
+            <line x1="218" y1="95" x2="234" y2="95" stroke="#52525B" stroke-width="1.8"/>
+            <polygon points="234,90 242,95 234,100" fill="#52525B"/>
 
-            <rect x="310" y="22" width="262" height="140" rx="4" fill="#FAF9F6" stroke="#D4D4D8" stroke-width="1.5"/>
-            <text x="322" y="44" font-family="system-ui, sans-serif" font-size="11" font-weight="bold" fill="#52525B">STAGE 2 · PROVENANCE &amp; EVAL</text>
-            <text x="322" y="66" font-family="Georgia, serif" font-size="15" font-weight="bold" fill="#18181B">sci-agent-guard</text>
-            <text x="322" y="88" font-family="system-ui, sans-serif" font-size="11.5" fill="#3F3F46">• Verifies _manifest.json 1:1</text>
-            <text x="322" y="106" font-family="system-ui, sans-serif" font-size="11.5" fill="#3F3F46">• JSONL compliance-theater forensics</text>
-            <text x="322" y="124" font-family="system-ui, sans-serif" font-size="11.5" fill="#3F3F46">• Blind AB/BA + STOP@k rollback</text>
-            <text x="322" y="142" font-family="system-ui, sans-serif" font-size="11.5" fill="#3F3F46">• GoSkills FTS5 + stylometry linter</text>
+            <rect x="244" y="22" width="208" height="145" rx="4" fill="#FAF9F6" stroke="#D4D4D8" stroke-width="1.5"/>
+            <text x="256" y="44" font-family="system-ui, sans-serif" font-size="10.5" font-weight="bold" fill="#52525B">STAGE 2 · PROVENANCE</text>
+            <text x="256" y="65" font-family="Georgia, serif" font-size="14" font-weight="bold" fill="#18181B">sci-agent-guard</text>
+            <text x="256" y="87" font-family="system-ui, sans-serif" font-size="11" fill="#3F3F46">• Verifies _manifest.json 1:1</text>
+            <text x="256" y="105" font-family="system-ui, sans-serif" font-size="11" fill="#3F3F46">• JSONL trace forensics</text>
+            <text x="256" y="123" font-family="system-ui, sans-serif" font-size="11" fill="#3F3F46">• Blind AB/BA + STOP@k</text>
+            <text x="256" y="141" font-family="system-ui, sans-serif" font-size="11" fill="#3F3F46">• GoSkills FTS5 + stylometry</text>
 
-            <line x1="572" y1="92" x2="594" y2="92" stroke="#52525B" stroke-width="1.8"/>
-            <polygon points="594,87 604,92 594,97" fill="#52525B"/>
+            <line x1="452" y1="95" x2="468" y2="95" stroke="#52525B" stroke-width="1.8"/>
+            <polygon points="468,90 476,95 468,100" fill="#52525B"/>
 
-            <rect x="606" y="22" width="260" height="140" rx="4" fill="#FAF9F6" stroke="#D4D4D8" stroke-width="1.5"/>
-            <text x="618" y="44" font-family="system-ui, sans-serif" font-size="11" font-weight="bold" fill="#52525B">STAGE 3 · VISUAL PARITY</text>
-            <text x="618" y="66" font-family="Georgia, serif" font-size="15" font-weight="bold" fill="#18181B">rea-visual-verify</text>
-            <text x="618" y="88" font-family="system-ui, sans-serif" font-size="11.5" fill="#3F3F46">• SSIM + EdgeIoU + CIELAB dE2000</text>
-            <text x="618" y="106" font-family="system-ui, sans-serif" font-size="11.5" fill="#3F3F46">• Optional INT8 DINOv2 ONNX</text>
-            <text x="618" y="124" font-family="system-ui, sans-serif" font-size="11.5" fill="#3F3F46">• OKLab/WCAG + OCR claim subset</text>
-            <text x="618" y="142" font-family="system-ui, sans-serif" font-size="11.5" fill="#3F3F46">• Figma/vector L0..L4 mutation gate</text>
+            <rect x="478" y="22" width="208" height="145" rx="4" fill="#FAF9F6" stroke="#D4D4D8" stroke-width="1.5"/>
+            <text x="490" y="44" font-family="system-ui, sans-serif" font-size="10.5" font-weight="bold" fill="#52525B">STAGE 3 · VISUAL PARITY</text>
+            <text x="490" y="65" font-family="Georgia, serif" font-size="14" font-weight="bold" fill="#18181B">rea-visual-verify</text>
+            <text x="490" y="87" font-family="system-ui, sans-serif" font-size="11" fill="#3F3F46">• SSIM + EdgeIoU + dE2000</text>
+            <text x="490" y="105" font-family="system-ui, sans-serif" font-size="11" fill="#3F3F46">• Optional INT8 DINOv2 ONNX</text>
+            <text x="490" y="123" font-family="system-ui, sans-serif" font-size="11" fill="#3F3F46">• OKLab/WCAG + OCR claims</text>
+            <text x="490" y="141" font-family="system-ui, sans-serif" font-size="11" fill="#3F3F46">• Figma/vector L0..L4 gate</text>
+
+            <line x1="686" y1="95" x2="702" y2="95" stroke="#1D4ED8" stroke-width="1.8"/>
+            <polygon points="702,90 710,95 702,100" fill="#1D4ED8"/>
+
+            <rect x="712" y="22" width="198" height="145" rx="4" fill="#FAF9F6" stroke="#1D4ED8" stroke-width="1.8"/>
+            <text x="724" y="44" font-family="system-ui, sans-serif" font-size="10.5" font-weight="bold" fill="#1D4ED8">STAGE 4 · TELEMETRY</text>
+            <text x="724" y="65" font-family="Georgia, serif" font-size="14" font-weight="bold" fill="#18181B">sci-eval-telemetry</text>
+            <text x="724" y="87" font-family="system-ui, sans-serif" font-size="11" fill="#3F3F46">• Stage-gate artifact audit</text>
+            <text x="724" y="105" font-family="system-ui, sans-serif" font-size="11" fill="#3F3F46">• Human-vs-LLM calibration</text>
+            <text x="724" y="123" font-family="system-ui, sans-serif" font-size="11" fill="#3F3F46">• AST mutation invariants</text>
+            <text x="724" y="141" font-family="system-ui, sans-serif" font-size="11" fill="#3F3F46">• IDE friction &amp; FTS5 memory</text>
           </svg>
         </div>
 
@@ -141,6 +152,12 @@ python run_benchmarks.py --standalone --out benchmarks_cpu_repro.json</code></pr
               <td>CPU Python 3.10+ (NumPy, Pillow, scikit-image)</td>
               <td><a href="https://github.com/ibenhanan5757-beep/rea-visual-verify" rel="noopener">Repository</a> · <a href="https://github.com/ibenhanan5757-beep/rea-visual-verify/releases/tag/v1.0.0" rel="noopener">v1.0.0</a></td>
             </tr>
+            <tr>
+              <td><code>sci-eval-telemetry</code></td>
+              <td>Stage-gate deliverable contracts, cohort-stratified human-vs-LLM calibration (<code>MAE = 8.67</code> overall; opposing cohort bias signs), blind-spot audit, AST mutation invariants, secret-redacted IDE friction scan, SQLite FTS5 cross-workflow memory.</td>
+              <td>Python 3.10+ stdlib (zero dependencies)</td>
+              <td><a href="https://github.com/ibenhanan5757-beep/sci-eval-telemetry" rel="noopener">Repository</a> · <a href="https://github.com/ibenhanan5757-beep/sci-eval-telemetry/releases/tag/v1.0.0" rel="noopener">v1.0.0</a></td>
+            </tr>
           </tbody>
         </table>
       </section>
@@ -148,7 +165,7 @@ python run_benchmarks.py --standalone --out benchmarks_cpu_repro.json</code></pr
       <section id="validation" aria-labelledby="validation-heading">
         <h2 id="validation-heading">Empirical Validation &amp; Completed Scientific Works</h2>
         <p>
-          Alongside standalone software benchmarks, the workflow architecture was field-tested across completed national academic competitions, technical systems, and empirical student studies in Indonesia (2025–2026). All pending or unannounced competition entries are withheld to preserve originality rules.
+          Alongside standalone software benchmarks, the workflow architecture was field-tested across completed national academic competitions, technical systems, and empirical student studies in Indonesia (2025–2026). Pairing internal LLM rubric scores against official human juries in <code>sci-eval-telemetry</code> shows systematic cohort divergence: LLM judges scored conservatively on single-tier cohorts (<code>-16.6</code> pts on Navigation, <code>-1.4</code> pts on SPEKTA XIV, <code>-7.0</code> pts on Gebyar BPI; mean bias <code>-8.33</code> pts) yet exhibited optimism bias in mixed high-school/university pools (<code>+14.6</code> pts on BETF Untirta; <code>+3.75</code> pts on SPE Energy Voice; mean bias <code>+9.18</code> pts). Separately, anonymized telemetry across <code>9,885</code> IDE event rows (400-prompt recent window) pinpointed token/quota exhaustion (<code>21</code>), unverified-claim friction (<code>18</code>), and rule-drift events (<code>13</code>) as the dominant operational bottlenecks. All pending or unannounced competition entries are withheld to preserve originality rules.
         </p>
 
         <table>
