@@ -1,4 +1,4 @@
 # SHA-256 checksums for archived preprint and reproducibility artifacts
 
-987da3cb93f6fd792913a51d40368f75e69f17506932b8692620ec60b2206709  papers/Compliance-Theater-Agentic-Scientific-Workflows.pdf  (603090 bytes)
+ae78826bef6d762e7a595bf5c2faf795863088f3dbf538ae516f7bf648663392  papers/Compliance-Theater-Agentic-Scientific-Workflows.pdf  (603153 bytes)
 962176b0aa44dc48b9749f22777b7e0230ed74fe3e8b0b753bd1209dde2cc859  artifacts/repro_bundle.zip  (61729 bytes)
